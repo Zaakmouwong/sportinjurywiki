@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>运动伤害维基 - 您的运动伤害综合指南</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩹</text></svg>">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>运动伤害维基</span>
+                </div>
+                <div class="user-actions">
+                    <select id="language-select">
+                        <option value="en">English</option>
+                        <option value="zh" selected>中文</option>
+                        <option value="es">Español</option>
+                    </select>
+                    <div class="profile" id="user-profile">
+                        <i class="fas fa-user-circle"></i>
+                        <span id="username-display">访客</span>
+                    </div>
+                    <button id="login-btn">登录</button>
+                    <button id="logout-btn" style="display:none;">退出</button>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="nav-link active" data-page="home"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="#" class="nav-link" data-page="injuries"><i class="fas fa-band-aid"></i> 伤害类型</a></li>
+                    <li><a href="#" class="nav-link" data-page="rehab"><i class="fas fa-recycle"></i> 康复方法</a></li>
+                    <li><a href="#" class="nav-link" data-page="emergency"><i class="fas fa-first-aid"></i> 紧急处理</a></li>
+                    <li><a href="#" class="nav-link" data-page="symptom-checker"><i class="fas fa-stethoscope"></i> 症状检查</a></li>
+                    <li><a href="#" class="nav-link" data-page="community"><i class="fas fa-users"></i> 社区</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact"><i class="fas fa-address-book"></i> 联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main>
+        <!-- 首页内容 -->
+        <section id="home-page" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>欢迎来到运动伤害维基</h1>
+                        <p>您的运动伤害综合指南：了解伤害类型、治疗方案和预防方法</p>
+                        <div class="search-box">
+                            <input type="text" id="search-input" placeholder="搜索伤害类型、治疗方法、紧急处理...">
+                            <button id="search-btn"><i class="fas fa-search"></i> 搜索</button>
+                        </div>
+                        <div id="search-results" class="search-results"></div>
+                        <div class="cta-buttons">
+                            <button class="cta-button" id="view-catalog-btn"><i class="fas fa-book-medical"></i> 查看伤害目录</button>
+                            <button class="cta-button" id="explore-rehab-btn"><i class="fas fa-hands-helping"></i> 探索康复方法</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-content">
+                <div class="container">
+                    <h2 class="section-title">特色内容</h2>
+                    <div class="features-grid">
+                        <!-- 内容将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 伤害类型页面 -->
+        <section id="injuries-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-band-aid"></i> 伤害类型</h1>
+                    <p>了解常见的运动伤害类型、症状及其原因</p>
+                </div>
+                
+                <div class="filter-section">
+                    <div class="filter-options">
+                        <button class="filter-btn active" data-filter="all">全部</button>
+                        <button class="filter-btn" data-filter="muscle">肌肉伤害</button>
+                        <button class="filter-btn" data-filter="joint">关节伤害</button>
+                        <button class="filter-btn" data-filter="bone">骨骼伤害</button>
+                        <button class="filter-btn" data-filter="tendon">肌腱伤害</button>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-select">
+                            <option value="name-asc">按名称排序 (A-Z)</option>
+                            <option value="name-desc">按名称排序 (Z-A)</option>
+                            <option value="severity">按严重程度排序</option>
+                            <option value="recovery">按恢复时间排序</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="injury-list">
+                    <!-- 伤害列表将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 康复方法页面 -->
+        <section id="rehab-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-recycle"></i> 康复方法</h1>
+                    <p>探索有效的康复方法和技巧，帮助您从运动伤害中恢复</p>
+                </div>
+                <div class="rehab-content">
+                    <div class="rehab-categories">
+                        <!-- 康复方法将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 紧急处理页面 -->
+        <section id="emergency-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-first-aid"></i> 紧急处理</h1>
+                    <p>掌握运动伤害的急救知识，确保及时和适当的处理</p>
+                </div>
+                <div class="emergency-content">
+                    <!-- 紧急处理内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 症状检查器页面 -->
+        <section id="symptom-checker-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-stethoscope"></i> 症状检查器</h1>
+                    <p>根据症状识别可能的伤害类型，并获得适当的治疗建议</p>
+                </div>
+                <div class="symptom-checker-container">
+                    <div class="checker-progress">
+                        <div class="progress-step active" data-step="1">选择部位</div>
+                        <div class="progress-step" data-step="2">选择症状</div>
+                        <div class="progress-step" data-step="3">查看结果</div>
+                    </div>
+                    
+                    <div class="checker-step active" id="step-1">
+                        <h3>哪个部位感到不适？</h3>
+                        <div class="body-parts">
+                            <!-- 身体部位将通过JavaScript动态加载 -->
+                        </div>
+                    </div>
+                    
+                    <div class="checker-step" id="step-2">
+                        <h3>选择您的症状</h3>
+                        <div class="symptoms-list">
+                            <!-- 症状列表将通过JavaScript动态加载 -->
+                        </div>
+                        <div class="step-navigation">
+                            <button class="btn-secondary" id="back-to-step1"><i class="fas fa-arrow-left"></i> 上一步</button>
+                            <button class="btn-primary" id="proceed-to-step3">下一步 <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    
+                    <div class="checker-step" id="step-3">
+                        <h3>可能的伤害类型</h3>
+                        <div class="results-container">
+                            <!-- 检查结果将通过JavaScript动态加载 -->
+                        </div>
+                        <div class="step-navigation">
+                            <button class="btn-secondary" id="back-to-step2"><i class="fas fa-arrow-left"></i> 重新选择症状</button>
+                            <button class="btn-primary" id="restart-checker"><i class="fas fa-redo"></i> 重新开始</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社区页面 -->
+        <section id="community-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-users"></i> 社区</h1>
+                    <p>与其他运动爱好者交流经验，分享康复故事</p>
+                </div>
+                <div class="community-content">
+                    <div class="forum-preview">
+                        <h3>热门讨论</h3>
+                        <div class="forum-threads">
+                            <!-- 论坛帖子将通过JavaScript动态加载 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 搜索结果页面 -->
+        <section id="search-results-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <div class="search-nav-buttons">
+                        <button id="back-btn" class="nav-btn" title="后退">
+                            <i class="fas fa-arrow-left"></i> 后退
+                        </button>
+                        <button id="forward-btn" class="nav-btn" title="前进">
+                            前进 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <h1><i class="fas fa-search"></i> 搜索结果</h1>
+                    <p id="search-results-info">搜索：<span id="search-query"></span></p>
+                </div>
+                <div id="search-results-content" class="search-results-content">
+                    <!-- 搜索结果将动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我们页面 -->
+        <section id="contact-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-address-book"></i> 联系我们</h1>
+                    <p>有问题或建议？请随时联系我们</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-form-container">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">姓名</label>
+                                <input type="text" id="contact-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">电子邮件</label>
+                                <input type="email" id="contact-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">主题</label>
+                                <input type="text" id="contact-subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">消息</label>
+                                <textarea id="contact-message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">发送消息</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h3>其他联系方式</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>support@sportsinjurywiki.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+86 400-123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>北京市朝阳区运动健康中心</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>运动伤害维基</h3>
+                    <p>您的运动伤害综合指南，提供全面的伤害信息、治疗方案和预防方法。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="home">首页</a></li>
+                        <li><a href="#" class="nav-link" data-page="injuries">伤害类型</a></li>
+                        <li><a href="#" class="nav-link" data-page="rehab">康复方法</a></li>
+                        <li><a href="#" class="nav-link" data-page="emergency">紧急处理</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>资源</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="symptom-checker">症状检查</a></li>
+                        <li><a href="#" class="nav-link" data-page="community">社区论坛</a></li>
+                        <li><a href="#" class="nav-link" data-page="contact">联系我们</a></li>
+                        <li><a href="#" id="privacy-link">隐私政策</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>订阅我们的通讯</h3>
+                    <p>获取最新的运动伤害预防和治疗资讯。</p>
+                    <div class="subscription-form">
+                        <input type="email" id="newsletter-email" placeholder="您的电子邮箱">
+                        <button id="subscribe-btn">订阅</button>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="current-year">2025</span> 运动伤害维基. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 登录模态框 -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-user-circle"></i> 用户登录</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-username">用户名</label>
+                    <input type="text" id="login-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">密码</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn-primary">登录</button>
+                <p class="form-switch">还没有账号？ <a href="#" id="switch-to-register">立即注册</a></p>
+            </form>
+            
+            <form id="register-form" style="display:none;">
+                <div class="form-group">
+                    <label for="register-username">用户名</label>
+                    <input type="text" id="register-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">电子邮件</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">密码</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm">确认密码</label>
+                    <input type="password" id="register-confirm" required>
+                </div>
+                <button type="submit" class="btn-primary">注册</button>
+                <p class="form-switch">已有账号？ <a href="#" id="switch-to-login">立即登录</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- 加载脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>
